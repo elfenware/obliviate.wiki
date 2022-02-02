@@ -16,7 +16,7 @@ While you only have to remember one string of characters, the generated password
 
 ## What do I do in case a password gets compromised? How do I get a new password for the same site?
 
-If you change either your cipher key or the site name provided to Obliviate, you will receive a new password. Ideally, you want to change the cipher key rather than the site name, because the site name is easier to guess in case someone knows you cipher key.
+If you change either your cipher key or the site name provided to Obliviate, you will receive a new password. Ideally, you want to change the cipher key rather than the site name, because the site name is easier to guess in case someone knows your cipher key.
 
 ## Can my cipher key get compromised?
 
